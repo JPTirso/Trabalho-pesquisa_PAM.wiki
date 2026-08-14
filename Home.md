@@ -25,10 +25,6 @@ Diferenças fundamentais: Aplicativos Moveis vs. Desktop vs. Aplicações Web
 
 ### Tópico 4
 
-Verificação das informações, correção de possíveis erros e revisão da estrutura e organização do conteúdo.
-
-### Tópico 4
-
 Principais áreas de atuação do desenvolvedor mobile
 
 ### Tópico 5
