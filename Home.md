@@ -28,6 +28,7 @@ Principais áreas de atuação do desenvolvedor mobile
 Tendencias de mercado
 
 ### [[Conclusão|Conclusão]]
+O que concluímos com nossa pesquisa
 
 ## Introdução
 
