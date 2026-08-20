@@ -12,22 +12,22 @@ Este projeto foi desenvolvido em grupo, com as responsabilidades divididas entre
 
 ## Tópicos do trabalho
 
-### [[Tópico 1: Conceito e definição de desenvolvimento mobile|Topico-1-Conceito-e-Definicao]]
+### [[Tópico 1|Tópico-1:-Conceito-e-definição-de-desenvolvimento-mobile]]
 Conceito e definição de desenvolvimento mobile
 
-### [[Tópico 2: Evolução histórica dos aplicativos moveis|Topico-2-Evolucao-Historica]]
+### [[Tópico 2|Tópico-2:-Evolução-histórica-dos-aplicativos-moveis]]
 Evolução histórica dos aplicativos moveis
 
-### [[Tópico 3: Diferenças fundamentais: Aplicativos Moveis vs. Desktop vs. Aplicações Web|Topico-3-Diferencas-Fundamentais]]
+### [[Tópico 3|Tópico-3:-Diferenças-fundamentais:-Aplicativos-Moveis-vs.-Desktop-vs.-Aplicações-Web]]
 Diferenças fundamentais: Aplicativos Moveis vs. Desktop vs. Aplicações Web
 
-### [[Tópico 4: Principais áreas de atuação do desenvolvedor mobile|Topico-4-Principais-Areas]]
+### [[Tópico 4|Tópico-4:-Principais-áreas-do-desenvolvedor-mobile]]
 Principais áreas de atuação do desenvolvedor mobile
 
-### [[Tópico 5: Tendencias de mercado|Topico-5-Tendencias-de-Mercado]]
+### [[Tópico 5|Tópico-5:-Tendencias-de-mercado]]
 Tendencias de mercado
 
-### [[Conclusão|Conclusao]]
+### [[Conclusão|Conclusão]]
 
 ## Introdução
 
